@@ -4,18 +4,17 @@ title: System Dynamics Final Project
 description: Quartz Clock System Dynamics
 image: assets/images/merged-image.jpg
 ---
-<div class="image-container">
-  <img
-    src="assets/images/merged-image.jpg"
-    alt="Final Project">
+<div class="report-scroll">
+  <img src="merged-image.jpg" alt="MAE 3260 final group project report">
 </div>
 
 <style>
-.image-container img {
-  display: block;
-  width: 100%;
-  max-width: 700px;
-  height: auto;
-  margin: 0 auto;
+.report-scroll {
+  overflow-x: auto;
+}
+.report-scroll img {
+  height: 700px;
+  width: auto;
+  max-width: none !important;
 }
 </style>
