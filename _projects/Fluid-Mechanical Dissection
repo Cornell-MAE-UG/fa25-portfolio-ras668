@@ -4,3 +4,25 @@ title: Fluid-Mechanical Dissection
 image: 
 ---
 We are working on a vacuum pump.
+# Teardown Video
+<div class="video-container">
+  <iframe
+    src="https://www.youtube.com/embed/pUV-y2wImSM"
+    title="Dissection Video"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+
+
+# Dissection Video
+
+<div class="video-container">
+  <iframe
+    src="https://www.youtube.com/embed/pUV-y2wImSM"
+    title="Dissection Video"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+
