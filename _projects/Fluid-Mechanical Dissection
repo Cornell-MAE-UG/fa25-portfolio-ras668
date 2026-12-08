@@ -19,7 +19,7 @@ We are working on a vacuum pump.
 
 <div class="video-container">
   <iframe
-    src="https://www.youtube.com/watch?v=SJGJVwIuE8s"
+    src="https://www.youtube.com/embed/SJGJVwIuE8s"
     title="Dissection Video"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
     allowfullscreen>
